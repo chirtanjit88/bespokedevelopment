@@ -1,2 +1,5 @@
 # Ignore static HTML prototype folder
 /html/
+
+# Ignore WordPress configuration file
+/wp-config.php
