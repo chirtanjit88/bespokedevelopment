@@ -1,0 +1,348 @@
+{
+    "key": "group_bespoke_blog_featured",
+    "title": "Block: Featured Blog Article",
+    "fields": [
+        {
+            "key": "field_blog_feat_tab_source",
+            "label": "Content Source",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_blog_feat_source",
+            "label": "Content Source Mode",
+            "name": "content_source",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Choose whether to pick an existing WordPress post, fetch the latest post automatically, or enter manual custom content.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "post": "Select a Blog Post (Dynamic)",
+                "latest": "Auto-Fetch Latest Sticky \/ Published Post",
+                "manual": "Custom \/ Manual Entry"
+            },
+            "default_value": "post",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_blog_feat_post",
+            "label": "Select Blog Post",
+            "name": "selected_post",
+            "aria-label": "",
+            "type": "post_object",
+            "instructions": "Select the published blog post to feature in this spotlight card.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_blog_feat_source",
+                        "operator": "==",
+                        "value": "post"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "post_type": [
+                "post"
+            ],
+            "taxonomy": [],
+            "return_format": "object",
+            "multiple": 0,
+            "allow_null": 1,
+            "ui": 1,
+            "bidirectional_target": []
+        },
+        {
+            "key": "field_blog_feat_tab_content",
+            "label": "Article Content",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_blog_feat_primary_badge",
+            "label": "Primary Badge Label",
+            "name": "primary_badge",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Solid gold badge text (e.g. FEATURED STORY).",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "FEATURED STORY",
+            "placeholder": "FEATURED STORY",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_blog_feat_sec_badge",
+            "label": "Secondary Badge Label (Category)",
+            "name": "secondary_badge",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Outlined badge text (e.g. CORPORATE GIFTING). Leave empty to use the post's primary category.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "e.g. CORPORATE GIFTING",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_blog_feat_image",
+            "label": "Article Visual \/ Image",
+            "name": "featured_image",
+            "aria-label": "",
+            "type": "image",
+            "instructions": "Featured photo displayed on the left (e.g. blog-featured.jpg). Leave empty to use the post's featured image.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "array",
+            "library": "all",
+            "preview_size": "medium",
+            "min_width": 0,
+            "min_height": 0,
+            "min_size": 0,
+            "max_width": 0,
+            "max_height": 0,
+            "max_size": 0,
+            "mime_types": ""
+        },
+        {
+            "key": "field_blog_feat_title",
+            "label": "Headline \/ Title",
+            "name": "article_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Article title headline. Leave empty to use the post's title.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_blog_feat_excerpt",
+            "label": "Article Excerpt \/ Summary",
+            "name": "article_excerpt",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Summary teaser paragraph. Leave empty to use the post's excerpt.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "rows": 4,
+            "new_lines": "br",
+            "maxlength": ""
+        },
+        {
+            "key": "field_blog_feat_tab_meta",
+            "label": "Metadata & Link",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_blog_feat_author",
+            "label": "Author Name",
+            "name": "author_name",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Author attribution (e.g. Arundhati Sen). Leave empty to use the post author's display name.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "e.g. Arundhati Sen",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_blog_feat_date",
+            "label": "Publication Date Display",
+            "name": "published_date",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Custom date string (e.g. October 12, 2024). Leave empty to use the post's publish date.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "e.g. October 12, 2024",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_blog_feat_readtime",
+            "label": "Reading Duration",
+            "name": "reading_time",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Reading time estimate (e.g. 6 Min Read). Leave empty to automatically calculate from the post content word count.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "e.g. 6 Min Read",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_blog_feat_btn_text",
+            "label": "Button Label",
+            "name": "button_text",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Text for the call-to-action button.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "READ FULL STORY",
+            "placeholder": "READ FULL STORY",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_blog_feat_btn_url",
+            "label": "Button Link \/ URL",
+            "name": "button_url",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Custom link URL. Leave empty to link directly to the blog post permalink.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "bespoke\/blog-featured"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Fields for the Featured Blog Article spotlight card block (Reference: html\/blog.html lines 154-203).",
+    "show_in_rest": false,
+    "display_title": "",
+    "allow_ai_access": false,
+    "ai_description": "",
+    "modified": 1793086912
+}

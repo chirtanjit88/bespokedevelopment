@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "bespoke/inner-banner",
+  "title": "Inner Page Hero Banner",
+  "description": "Inner page hero showcase banner with pretitle, headings, right-bleed showcase image, and description inspired by about.html.",
+  "category": "bespoke-blocks",
+  "icon": "cover-image",
+  "keywords": ["banner", "hero", "inner banner", "about", "contact", "listing", "bespoke"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "supports": {
+    "align": ["full", "wide"],
+    "anchor": true,
+    "customClassName": true,
+    "jsx": true
+  }
+}

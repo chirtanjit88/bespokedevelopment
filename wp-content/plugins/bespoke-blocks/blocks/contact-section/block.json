@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "bespoke/contact-section",
+  "title": "Contact Details & Form",
+  "description": "Two-column luxury contact section with contact details, office address, social links, and message form.",
+  "category": "bespoke-blocks",
+  "icon": "email",
+  "keywords": ["contact", "form", "details", "message", "enquiry", "address", "phone"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "supports": {
+    "align": ["full", "wide"],
+    "anchor": true,
+    "customClassName": true,
+    "jsx": true
+  }
+}

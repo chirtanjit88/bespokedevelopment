@@ -1,0 +1,194 @@
+{
+    "key": "group_6ace0f92d4b81",
+    "title": "Block - About Pillars \/ What Guides Us",
+    "fields": [
+        {
+            "key": "field_6ace0f92e9a01",
+            "label": "Section Pretitle",
+            "name": "section_pretitle",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Uppercase pretitle badge\/heading above the title (e.g. WHAT GUIDES US).",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6ace0f92e9a02",
+            "label": "Section Title",
+            "name": "section_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Main section heading (e.g. The Four Pillars of Mridalia).",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6ace0f92e9a03",
+            "label": "Pillars",
+            "name": "pillars",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "Add the pillar cards with icons, titles, and descriptions.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "100",
+                "class": "",
+                "id": ""
+            },
+            "layout": "block",
+            "pagination": 0,
+            "min": 0,
+            "max": 0,
+            "collapsed": "field_6ace0f92e9a06",
+            "button_label": "Add Pillar",
+            "rows_per_page": 20,
+            "sub_fields": [
+                {
+                    "key": "field_6ace0f92e9a04",
+                    "label": "Bootstrap Icon Class",
+                    "name": "icon_class",
+                    "aria-label": "",
+                    "type": "icon_picker",
+                    "instructions": "Bootstrap icon class name (e.g. bi-gem, bi-flower1, bi-shield-check, bi-truck).",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "tabs": [
+                        "bi",
+                        "dashicons",
+                        "media_library",
+                        "url"
+                    ],
+                    "return_format": "string",
+                    "allow_in_bindings": 0,
+                    "library": "all",
+                    "default_value": {
+                        "type": null,
+                        "value": null
+                    },
+                    "parent_repeater": "field_6ace0f92e9a03"
+                },
+                {
+                    "key": "field_6ace0f92e9a05",
+                    "label": "Custom Icon Image (SVG \/ PNG)",
+                    "name": "icon_image",
+                    "aria-label": "",
+                    "type": "image",
+                    "instructions": "Optional custom icon upload. If provided, overrides the icon class.",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "return_format": "array",
+                    "library": "all",
+                    "min_width": "",
+                    "min_height": "",
+                    "min_size": "",
+                    "max_width": "",
+                    "max_height": "",
+                    "max_size": "",
+                    "mime_types": "",
+                    "allow_in_bindings": 0,
+                    "preview_size": "thumbnail",
+                    "parent_repeater": "field_6ace0f92e9a03"
+                },
+                {
+                    "key": "field_6ace0f92e9a06",
+                    "label": "Pillar Title",
+                    "name": "title",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "Pillar heading (e.g. Artisanal Heritage).",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "allow_in_bindings": 0,
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_6ace0f92e9a03"
+                },
+                {
+                    "key": "field_6ace0f92e9a07",
+                    "label": "Pillar Description",
+                    "name": "description",
+                    "aria-label": "",
+                    "type": "textarea",
+                    "instructions": "Detailed narrative description for this pillar.",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "rows": 3,
+                    "placeholder": "",
+                    "new_lines": "",
+                    "allow_in_bindings": 0,
+                    "parent_repeater": "field_6ace0f92e9a03"
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "bespoke\/about-pillars"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "display_title": "",
+    "allow_ai_access": false,
+    "ai_description": "",
+    "modified": 1791894088
+}

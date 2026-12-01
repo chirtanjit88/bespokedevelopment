@@ -1,0 +1,19 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "bespoke/why-choose-us",
+  "title": "Why Choose Us / About Showcase",
+  "description": "Showcase section with large hamper imagery, story narrative, feature badges, and CTA button.",
+  "category": "bespoke-blocks",
+  "icon": "awards",
+  "keywords": ["about", "why", "showcase", "features", "bespoke", "story"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "supports": {
+    "align": ["full", "wide"],
+    "anchor": true,
+    "customClassName": true
+  }
+}

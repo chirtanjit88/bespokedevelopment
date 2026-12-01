@@ -1,0 +1,112 @@
+{
+    "key": "group_bespoke_custom_solution",
+    "title": "Block: Custom Gift Solution Banner",
+    "fields": [
+        {
+            "key": "field_cust_sol_gift_icon",
+            "label": "Gift Icon Graphic",
+            "name": "gift_icon",
+            "aria-label": "",
+            "type": "image",
+            "instructions": "Decorative gift icon shown on the left (e.g. cta-gift-icon.png).",
+            "required": 0,
+            "conditional_logic": 0,
+            "return_format": "array",
+            "library": "all",
+            "preview_size": "thumbnail"
+        },
+        {
+            "key": "field_cust_sol_pretitle",
+            "label": "Section Pretitle",
+            "name": "section_pretitle",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Small gold pretitle (e.g. NEED A CUSTOM GIFT SOLUTION?).",
+            "required": 0,
+            "conditional_logic": 0,
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_cust_sol_title",
+            "label": "Section Title",
+            "name": "section_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Main headline (e.g. Let's Create Something Meaningful Together).",
+            "required": 0,
+            "conditional_logic": 0,
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_cust_sol_description",
+            "label": "Description",
+            "name": "description",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Support text describing custom gifting assistance.",
+            "required": 0,
+            "conditional_logic": 0,
+            "default_value": "",
+            "placeholder": "",
+            "rows": 3,
+            "new_lines": "br"
+        },
+        {
+            "key": "field_cust_sol_button_text",
+            "label": "Button Text",
+            "name": "button_text",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Call-to-action button text (e.g. ENQUIRE NOW).",
+            "required": 0,
+            "conditional_logic": 0,
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_cust_sol_button_url",
+            "label": "Button Link / Modal Anchor",
+            "name": "button_url",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Target URL or modal ID (e.g. #enquireModal).",
+            "required": 0,
+            "conditional_logic": 0,
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_cust_sol_botanical_img",
+            "label": "Botanical Corner Graphic",
+            "name": "botanical_image",
+            "aria-label": "",
+            "type": "image",
+            "instructions": "Right-corner botanical illustration overlay (e.g. cta-botanical.png).",
+            "required": 0,
+            "conditional_logic": 0,
+            "return_format": "array",
+            "library": "all",
+            "preview_size": "medium"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "bespoke/custom-solution-banner"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Configuration fields for Custom Gift Solution Banner block.",
+    "show_in_rest": 0
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "bespoke/curation-journey",
+  "title": "Curation Journey / Process Steps",
+  "description": "Numbered step cards displaying the bespoke curation journey, method, and process timeline inspired by about.html.",
+  "category": "bespoke-blocks",
+  "icon": "list-view",
+  "keywords": ["process", "journey", "curation", "steps", "timeline", "method", "about", "bespoke"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "supports": {
+    "align": ["full", "wide"],
+    "anchor": true,
+    "customClassName": true,
+    "jsx": true
+  }
+}

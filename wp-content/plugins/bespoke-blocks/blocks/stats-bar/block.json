@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "bespoke/stats-bar",
+  "title": "Statistics Bar / Strip",
+  "description": "Wine & gold contrast statistics strip with metrics, labels, and responsive divider borders inspired by about.html.",
+  "category": "bespoke-blocks",
+  "icon": "chart-bar",
+  "keywords": ["stats", "statistics", "numbers", "counter", "about", "bespoke"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "supports": {
+    "align": ["full", "wide"],
+    "anchor": true,
+    "customClassName": true,
+    "jsx": true
+  }
+}

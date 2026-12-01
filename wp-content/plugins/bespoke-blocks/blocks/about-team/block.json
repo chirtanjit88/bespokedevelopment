@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "bespoke/about-team",
+  "title": "Master Curators / Team Showcase",
+  "description": "Showcase of master curators and craft leads with portrait photography, designations, and bios inspired by about.html.",
+  "category": "bespoke-blocks",
+  "icon": "groups",
+  "keywords": ["team", "curators", "visionaries", "members", "leads", "about", "bespoke"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "supports": {
+    "align": ["full", "wide"],
+    "anchor": true,
+    "customClassName": true,
+    "jsx": true
+  }
+}

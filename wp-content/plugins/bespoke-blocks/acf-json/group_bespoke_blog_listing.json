@@ -1,0 +1,964 @@
+{
+    "key": "group_bespoke_blog_listing",
+    "title": "Block: Blog Articles Grid & Sidebar",
+    "fields": [
+        {
+            "key": "field_blog_list_tab_grid",
+            "label": "Articles Grid & Query",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_blog_list_per_page",
+            "label": "Articles Per Page",
+            "name": "posts_per_page",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Number of articles displayed per page in the 2-column grid.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 6,
+            "min": 1,
+            "max": 50,
+            "step": 1,
+            "placeholder": 6,
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_blog_list_orderby",
+            "label": "Sort Order",
+            "name": "order_by",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "How articles are sorted in the grid.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "date": "Date (Newest First)",
+                "popular": "Popularity (Comment Count)",
+                "title": "Title (Alphabetical)"
+            },
+            "default_value": "date",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_blog_list_exclude_sticky",
+            "label": "Exclude Sticky Post",
+            "name": "exclude_sticky",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Prevent sticky articles (e.g. featured spotlight story) from repeating in the main grid.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 1,
+            "ui": 1,
+            "ui_on_text": "Exclude",
+            "ui_off_text": "Include",
+            "message": ""
+        },
+        {
+            "key": "field_blog_list_read_more",
+            "label": "Read More Button Text",
+            "name": "read_more_text",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Card footer button text (e.g. READ ARTICLE).",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "READ ARTICLE",
+            "placeholder": "READ ARTICLE",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_blog_list_pagination",
+            "label": "Enable Pagination",
+            "name": "enable_pagination",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Show numbered pagination controls below the article grid.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 1,
+            "ui": 1,
+            "ui_on_text": "Enabled",
+            "ui_off_text": "Disabled",
+            "message": ""
+        },
+        {
+            "key": "field_blog_list_tab_sidebar",
+            "label": "Sidebar Layout",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_blog_list_enable_sidebar",
+            "label": "Enable Sidebar",
+            "name": "enable_sidebar",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Display the editorial sidebar next to the article grid. If disabled, the grid becomes full width.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 1,
+            "ui": 1,
+            "ui_on_text": "Enabled",
+            "ui_off_text": "Disabled",
+            "message": ""
+        },
+        {
+            "key": "field_blog_list_sidebar_pos",
+            "label": "Sidebar Column Position",
+            "name": "sidebar_position",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Choose whether the sidebar sits on the right or left of the articles grid.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_blog_list_enable_sidebar",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "right": "Right Column (Standard)",
+                "left": "Left Column"
+            },
+            "default_value": "right",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_blog_list_tab_curator",
+            "label": "Curator Widget",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_blog_list_enable_sidebar",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_blog_list_enable_curator",
+            "label": "Enable Curator Widget",
+            "name": "enable_curator_widget",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Show the 'From The Curator' widget at the top of the sidebar.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 1,
+            "ui": 1,
+            "ui_on_text": "Show",
+            "ui_off_text": "Hide",
+            "message": ""
+        },
+        {
+            "key": "field_blog_list_curator_title",
+            "label": "Widget Title",
+            "name": "curator_widget_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Headline for the curator widget.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_blog_list_enable_curator",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "From The Curator",
+            "placeholder": "From The Curator",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_blog_list_curator_avatar",
+            "label": "Curator Avatar Photo",
+            "name": "curator_avatar",
+            "aria-label": "",
+            "type": "image",
+            "instructions": "Circular portrait of the curator (e.g. about-showcase.png).",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_blog_list_enable_curator",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "array",
+            "library": "all",
+            "preview_size": "thumbnail",
+            "min_width": 0,
+            "min_height": 0,
+            "min_size": 0,
+            "max_width": 0,
+            "max_height": 0,
+            "max_size": 0,
+            "mime_types": ""
+        },
+        {
+            "key": "field_blog_list_curator_name",
+            "label": "Curator Name",
+            "name": "curator_name",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Name of the curator.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_blog_list_enable_curator",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Arundhati Sen",
+            "placeholder": "Arundhati Sen",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_blog_list_curator_role",
+            "label": "Curator Designation \/ Role",
+            "name": "curator_designation",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Small gold sub-designation.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_blog_list_enable_curator",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Head of Bespoke Curation",
+            "placeholder": "Head of Bespoke Curation",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_blog_list_curator_quote",
+            "label": "Curator Quote \/ Welcome Message",
+            "name": "curator_quote",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Curated quote describing the philosophy of the journal.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_blog_list_enable_curator",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "\"True gifting is an art form. It is the language of honor, gratitude, and lasting connection. Welcome to our journal.\"",
+            "placeholder": "",
+            "rows": 3,
+            "new_lines": "br",
+            "maxlength": ""
+        },
+        {
+            "key": "field_blog_list_tab_trending",
+            "label": "Trending Stories",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_blog_list_enable_sidebar",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_blog_list_enable_trending",
+            "label": "Enable Trending Stories Widget",
+            "name": "enable_trending_widget",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Display list of trending articles in the sidebar.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 1,
+            "ui": 1,
+            "ui_on_text": "Show",
+            "ui_off_text": "Hide",
+            "message": ""
+        },
+        {
+            "key": "field_blog_list_trending_title",
+            "label": "Trending Widget Title",
+            "name": "trending_widget_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Headline for trending stories widget.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_blog_list_enable_trending",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Trending Stories",
+            "placeholder": "Trending Stories",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_blog_list_trending_source",
+            "label": "Trending Source",
+            "name": "trending_source",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Automatically fetch latest articles or manually pick specific posts.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_blog_list_enable_trending",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "auto": "Auto (Latest Published Posts)",
+                "manual": "Manually Select Posts"
+            },
+            "default_value": "auto",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_blog_list_trending_posts",
+            "label": "Select Trending Posts",
+            "name": "trending_posts",
+            "aria-label": "",
+            "type": "post_object",
+            "instructions": "Pick up to 4-5 articles to display in the trending stories list.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_blog_list_trending_source",
+                        "operator": "==",
+                        "value": "manual"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "post_type": [
+                "post"
+            ],
+            "taxonomy": [],
+            "return_format": "object",
+            "multiple": 1,
+            "allow_null": 1,
+            "ui": 1,
+            "bidirectional_target": []
+        },
+        {
+            "key": "field_blog_list_trending_limit",
+            "label": "Number of Trending Posts",
+            "name": "trending_limit",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Number of items shown when trending source is Auto.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_blog_list_trending_source",
+                        "operator": "==",
+                        "value": "auto"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 4,
+            "min": 1,
+            "max": 10,
+            "step": 1,
+            "placeholder": 4,
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_blog_list_tab_cta",
+            "label": "Catalogue CTA Box",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_blog_list_enable_sidebar",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_blog_list_enable_cta",
+            "label": "Enable Catalogue CTA Box",
+            "name": "enable_cta_widget",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Show the wine & gold corporate catalogue call-to-action banner.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 1,
+            "ui": 1,
+            "ui_on_text": "Show",
+            "ui_off_text": "Hide",
+            "message": ""
+        },
+        {
+            "key": "field_blog_list_cta_icon",
+            "label": "CTA Icon Class",
+            "name": "cta_icon",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Bootstrap icon class (e.g. bi-box2-heart).",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_blog_list_enable_cta",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "bi-box2-heart",
+            "placeholder": "bi-box2-heart",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_blog_list_cta_title",
+            "label": "CTA Headline",
+            "name": "cta_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Main CTA headline.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_blog_list_enable_cta",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Planning Corporate Gifting?",
+            "placeholder": "Planning Corporate Gifting?",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_blog_list_cta_desc",
+            "label": "CTA Description",
+            "name": "cta_description",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Support text inside the CTA box.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_blog_list_enable_cta",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Download our curated 2024-25 Corporate Catalogue & Bespoke Lookbook for bulk order solutions.",
+            "placeholder": "",
+            "rows": 2,
+            "new_lines": "br",
+            "maxlength": ""
+        },
+        {
+            "key": "field_blog_list_cta_btn_text",
+            "label": "CTA Button Label",
+            "name": "cta_button_text",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Button text.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_blog_list_enable_cta",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "REQUEST CATALOGUE",
+            "placeholder": "REQUEST CATALOGUE",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_blog_list_cta_btn_url",
+            "label": "CTA Button Link \/ Modal",
+            "name": "cta_button_url",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Target URL or modal ID (e.g. #enquireModal).",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_blog_list_enable_cta",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "#enquireModal",
+            "placeholder": "#enquireModal",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_blog_list_tab_tags",
+            "label": "Explore Topics",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_blog_list_enable_sidebar",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_blog_list_enable_tags",
+            "label": "Enable Topics Widget",
+            "name": "enable_tags_widget",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Show the hashtag topic cloud in the sidebar.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 1,
+            "ui": 1,
+            "ui_on_text": "Show",
+            "ui_off_text": "Hide",
+            "message": ""
+        },
+        {
+            "key": "field_blog_list_tags_title",
+            "label": "Topics Widget Title",
+            "name": "tags_widget_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Headline for the tag cloud widget.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_blog_list_enable_tags",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Explore Topics",
+            "placeholder": "Explore Topics",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_blog_list_tags_source",
+            "label": "Topics Source",
+            "name": "tags_source",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Query WordPress post tags dynamically or configure custom topic hashtags.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_blog_list_enable_tags",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "auto": "Auto (WordPress Post Tags)",
+                "custom": "Custom Hashtag List"
+            },
+            "default_value": "auto",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_blog_list_custom_tags",
+            "label": "Custom Hashtags",
+            "name": "custom_tags",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "Add custom hashtag links.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_blog_list_tags_source",
+                        "operator": "==",
+                        "value": "custom"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "table",
+            "pagination": 0,
+            "min": 0,
+            "max": 20,
+            "collapsed": "",
+            "button_label": "Add Topic",
+            "rows_per_page": 20,
+            "sub_fields": [
+                {
+                    "key": "field_blog_list_tag_label",
+                    "label": "Hashtag Label",
+                    "name": "tag_label",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "e.g. #CorporateGifting",
+                    "required": 1,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "placeholder": "#CorporateGifting",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_blog_list_custom_tags"
+                },
+                {
+                    "key": "field_blog_list_tag_url",
+                    "label": "Link URL",
+                    "name": "tag_url",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "Target URL or filter link.",
+                    "required": 0,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "#",
+                    "placeholder": "#",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_blog_list_custom_tags"
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "bespoke\/blog-listing"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Fields for the Blog Articles Grid & Sidebar block (Reference: html\/blog.html lines 205-514).",
+    "show_in_rest": false,
+    "display_title": "",
+    "allow_ai_access": false,
+    "ai_description": "",
+    "modified": 1793094752
+}

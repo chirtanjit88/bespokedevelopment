@@ -1,0 +1,303 @@
+{
+    "key": "group_bespoke_product_listing",
+    "title": "Block: Product Listing Grid & Filters",
+    "fields": [
+        {
+            "key": "field_prod_list_tab_header",
+            "label": "Header & Display",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_prod_list_filters_title",
+            "label": "Filters Header Title",
+            "name": "filters_header_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Heading displayed above the filters sidebar (e.g. FILTERS OPTIONS).",
+            "required": 0,
+            "conditional_logic": 0,
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_prod_list_per_page",
+            "label": "Products Per Page",
+            "name": "products_per_page",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Number of products shown per page in the grid (e.g. 12). Leave blank to display all.",
+            "required": 0,
+            "conditional_logic": 0,
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_prod_list_tab_categories",
+            "label": "Category Filters",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_prod_list_enable_cat_filter",
+            "label": "Enable Category Filter",
+            "name": "enable_category_filter",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Toggle the Categories checkbox filter list in the sidebar.",
+            "required": 0,
+            "conditional_logic": 0,
+            "message": "Display Category Filters in Sidebar",
+            "default_value": 0,
+            "ui": 1
+        },
+        {
+            "key": "field_prod_list_cat_title",
+            "label": "Category Filter Title",
+            "name": "category_filter_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Title for category filters group (e.g. CATEGORIES).",
+            "required": 0,
+            "conditional_logic": 0,
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_prod_list_tab_occasions",
+            "label": "Occasion Filters",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_prod_list_enable_occ_filter",
+            "label": "Enable Occasion Filter",
+            "name": "enable_occasion_filter",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Toggle the Occasion filter list in the sidebar.",
+            "required": 0,
+            "conditional_logic": 0,
+            "message": "Display Occasion Filters in Sidebar",
+            "default_value": 0,
+            "ui": 1
+        },
+        {
+            "key": "field_prod_list_occ_title",
+            "label": "Occasion Filter Title",
+            "name": "occasion_filter_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Title for occasion filters group (e.g. OCCASION).",
+            "required": 0,
+            "conditional_logic": 0,
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_prod_list_occ_items",
+            "label": "Occasion Filter Items",
+            "name": "occasion_items",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "Add custom occasion filter options (e.g. Diwali, Christmas, New Year, Wedding, Corporate Events).",
+            "required": 0,
+            "conditional_logic": 0,
+            "layout": "block",
+            "pagination": 0,
+            "min": 0,
+            "max": 0,
+            "collapsed": "field_prod_list_occ_name",
+            "button_label": "Add Occasion Filter",
+            "sub_fields": [
+                {
+                    "key": "field_prod_list_occ_name",
+                    "label": "Occasion Name",
+                    "name": "name",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "Display label for occasion (e.g. DIWALI).",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "default_value": "",
+                    "placeholder": ""
+                },
+                {
+                    "key": "field_prod_list_occ_slug",
+                    "label": "Occasion Slug / Identifier",
+                    "name": "slug",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "Filter identifier (e.g. diwali). Matches product tag or category if used.",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "default_value": "",
+                    "placeholder": ""
+                }
+            ]
+        },
+        {
+            "key": "field_prod_list_tab_features",
+            "label": "Key Feature Filters",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_prod_list_enable_feat_filter",
+            "label": "Enable Feature Filter",
+            "name": "enable_feature_filter",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Toggle the Key Features filter list in the sidebar.",
+            "required": 0,
+            "conditional_logic": 0,
+            "message": "Display Key Features Filters in Sidebar",
+            "default_value": 0,
+            "ui": 1
+        },
+        {
+            "key": "field_prod_list_feat_title",
+            "label": "Feature Filter Title",
+            "name": "feature_filter_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Title for key features group (e.g. KEY FEATURES).",
+            "required": 0,
+            "conditional_logic": 0,
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_prod_list_feat_items",
+            "label": "Feature Filter Items",
+            "name": "feature_items",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "Add custom key features (e.g. Premium Packaging, Custom Branding, Eco-Friendly, Pan India Delivery).",
+            "required": 0,
+            "conditional_logic": 0,
+            "layout": "block",
+            "pagination": 0,
+            "min": 0,
+            "max": 0,
+            "collapsed": "field_prod_list_feat_name",
+            "button_label": "Add Feature Filter",
+            "sub_fields": [
+                {
+                    "key": "field_prod_list_feat_name",
+                    "label": "Feature Name",
+                    "name": "name",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "Display label for feature (e.g. PREMIUM PACKAGING).",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "default_value": "",
+                    "placeholder": ""
+                },
+                {
+                    "key": "field_prod_list_feat_slug",
+                    "label": "Feature Slug / Identifier",
+                    "name": "slug",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "Filter identifier (e.g. packaging).",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "default_value": "",
+                    "placeholder": ""
+                }
+            ]
+        },
+        {
+            "key": "field_prod_list_tab_labels",
+            "label": "Buttons & Actions",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_prod_list_clear_btn",
+            "label": "Clear Filters Button Text",
+            "name": "clear_filters_button_text",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Text for clear filters button (e.g. CLEAR FILTERS).",
+            "required": 0,
+            "conditional_logic": 0,
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_prod_list_details_btn",
+            "label": "View Details Button Text",
+            "name": "view_details_button_text",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Text for card product details button (e.g. View Details).",
+            "required": 0,
+            "conditional_logic": 0,
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_prod_list_enquiry_btn",
+            "label": "Enquiry Button Text",
+            "name": "enquiry_button_text",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Text for card enquiry modal button (e.g. Send Enquiry).",
+            "required": 0,
+            "conditional_logic": 0,
+            "default_value": "",
+            "placeholder": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "bespoke/product-listing"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Configuration fields for Product Listing Grid & Filters block.",
+    "show_in_rest": 0
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "bespoke/hero-banner",
+  "title": "Hero Banner Carousel",
+  "description": "Hero banner carousel with customizable slides, headings, descriptions, and CTA buttons.",
+  "category": "bespoke-blocks",
+  "icon": "slides",
+  "keywords": ["hero", "banner", "carousel", "slider", "bespoke"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "supports": {
+    "align": ["full", "wide"],
+    "anchor": true,
+    "customClassName": true,
+    "jsx": true
+  }
+}

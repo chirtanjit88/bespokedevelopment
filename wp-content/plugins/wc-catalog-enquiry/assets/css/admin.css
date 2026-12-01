@@ -1,0 +1,361 @@
+/**
+ * WooCommerce Catalog Mode & Product Enquiry - Admin Styles
+ */
+
+/* ==========================================================================
+   1. Admin Header & Tabs
+   ========================================================================== */
+.wcce-admin-wrap {
+	max-width: 1100px;
+	margin-top: 20px;
+}
+
+.wcce-admin-heading {
+	display: flex;
+	align-items: center;
+	font-size: 24px;
+	font-weight: 600;
+	color: #1e293b;
+	margin-bottom: 20px;
+}
+
+.wcce-badge-ver {
+	background: #e2e8f0;
+	color: #475569;
+	font-size: 12px;
+	font-weight: 600;
+	padding: 2px 8px;
+	border-radius: 12px;
+	margin-left: 10px;
+}
+
+.wcce-nav-tabs {
+	margin-bottom: 0;
+	border-bottom: 1px solid #c3c4c7;
+}
+
+.wcce-nav-tabs .nav-tab {
+	font-size: 14px;
+	font-weight: 600;
+	padding: 8px 16px;
+	background: #f6f7f7;
+	border-color: #c3c4c7;
+	color: #50575e;
+}
+
+.wcce-nav-tabs .nav-tab-active {
+	background: #ffffff;
+	border-bottom-color: #ffffff;
+	color: #1d2327;
+}
+
+.wcce-tab-content.card {
+	max-width: 100%;
+	padding: 24px 32px;
+	margin-top: 0;
+	border-top: none;
+	border-radius: 0 0 8px 8px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* ==========================================================================
+   2. Toggle Switches
+   ========================================================================== */
+.wcce-switch {
+	position: relative;
+	display: inline-block;
+	width: 48px;
+	height: 24px;
+}
+
+.wcce-switch input {
+	opacity: 0;
+	width: 0;
+	height: 0;
+}
+
+.wcce-slider {
+	position: absolute;
+	cursor: pointer;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background-color: #cbd5e1;
+	transition: 0.25s;
+	border-radius: 24px;
+}
+
+.wcce-slider:before {
+	position: absolute;
+	content: "";
+	height: 18px;
+	width: 18px;
+	left: 3px;
+	bottom: 3px;
+	background-color: white;
+	transition: 0.25s;
+	border-radius: 50%;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.wcce-switch input:checked + .wcce-slider {
+	background-color: #2563eb;
+}
+
+.wcce-switch input:focus + .wcce-slider {
+	box-shadow: 0 0 1px #2563eb;
+}
+
+.wcce-switch input:checked + .wcce-slider:before {
+	transform: translateX(24px);
+}
+
+/* Multiselect Box */
+.wcce-multiselect-box {
+	max-height: 180px;
+	overflow-y: auto;
+	border: 1px solid #cbd5e1;
+	background: #ffffff;
+	border-radius: 6px;
+	padding: 10px 14px;
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	max-width: 450px;
+}
+
+.wcce-checkbox-item {
+	font-size: 13px;
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	cursor: pointer;
+}
+
+/* ==========================================================================
+   3. Enquiry List Table Styling
+   ========================================================================== */
+.wcce-enquiries-admin-wrap .wp-list-table th,
+.wcce-enquiries-admin-wrap .wp-list-table td {
+	vertical-align: middle;
+}
+
+.wcce-table-thumb {
+	width: 44px;
+	height: 44px;
+	border-radius: 6px;
+	object-fit: cover;
+	border: 1px solid #e2e8f0;
+	display: block;
+}
+
+.wcce-product-col {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.wcce-product-link {
+	font-weight: 600;
+	color: #1e293b;
+	text-decoration: none;
+}
+
+.wcce-product-link:hover {
+	color: #2563eb;
+}
+
+.wcce-product-variation {
+	font-size: 12px;
+	color: #64748b;
+	margin-top: 2px;
+}
+
+.wcce-customer-col .wcce-customer-name {
+	font-size: 14px;
+	color: #0f172a;
+}
+
+.wcce-customer-contact {
+	font-size: 12px;
+	color: #64748b;
+	margin-top: 2px;
+}
+
+.wcce-customer-address {
+	color: #64748b;
+	font-style: italic;
+	margin-top: 2px;
+}
+
+/* Status Badges */
+.wcce-status-badge {
+	display: inline-block;
+	padding: 4px 10px;
+	border-radius: 12px;
+	font-size: 12px;
+	font-weight: 600;
+	text-transform: capitalize;
+}
+
+.wcce-status-new {
+	background: #eff6ff;
+	color: #1d4ed8;
+	border: 1px solid #bfdbfe;
+}
+
+.wcce-status-progress {
+	background: #fefce8;
+	color: #a16207;
+	border: 1px solid #fef08a;
+}
+
+.wcce-status-responded {
+	background: #f0fdf4;
+	color: #15803d;
+	border: 1px solid #bbf7d0;
+}
+
+.wcce-status-closed {
+	background: #f1f5f9;
+	color: #64748b;
+	border: 1px solid #cbd5e1;
+}
+
+.wcce-filter-actions {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.wcce-btn-export {
+	display: inline-flex !important;
+	align-items: center;
+	gap: 4px;
+}
+
+.wcce-row-actions {
+	display: flex;
+	gap: 6px;
+}
+
+.wcce-btn-delete {
+	color: #ef4444 !important;
+	border-color: #fca5a5 !important;
+}
+
+.wcce-btn-delete:hover {
+	background: #fee2e2 !important;
+	color: #b91c1c !important;
+}
+
+/* ==========================================================================
+   4. Admin Quick View Modal
+   ========================================================================== */
+.wcce-admin-modal-overlay {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	z-index: 100000;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.wcce-admin-modal-backdrop {
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background: rgba(15, 23, 42, 0.6);
+}
+
+.wcce-admin-modal-dialog {
+	position: relative;
+	width: 100%;
+	max-width: 600px;
+	background: #ffffff;
+	border-radius: 12px;
+	box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2);
+	overflow: hidden;
+	z-index: 2;
+	max-height: 90vh;
+	display: flex;
+	flex-direction: column;
+}
+
+.wcce-admin-modal-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 16px 24px;
+	background: #0f172a;
+	color: #ffffff;
+}
+
+.wcce-admin-modal-header h3 {
+	margin: 0;
+	color: #ffffff;
+	font-size: 16px;
+}
+
+.wcce-admin-modal-close {
+	background: none;
+	border: none;
+	color: #94a3b8;
+	font-size: 24px;
+	cursor: pointer;
+	padding: 0;
+	line-height: 1;
+}
+
+.wcce-admin-modal-close:hover {
+	color: #ffffff;
+}
+
+.wcce-admin-modal-body {
+	padding: 24px;
+	overflow-y: auto;
+}
+
+.wcce-modal-detail-row {
+	display: flex;
+	margin-bottom: 12px;
+	font-size: 13px;
+}
+
+.wcce-modal-detail-label {
+	width: 140px;
+	font-weight: 600;
+	color: #64748b;
+	flex-shrink: 0;
+}
+
+.wcce-modal-detail-value {
+	flex: 1;
+	color: #0f172a;
+}
+
+.wcce-modal-message-box {
+	background: #f8fafc;
+	border: 1px solid #e2e8f0;
+	border-radius: 8px;
+	padding: 14px;
+	font-size: 13px;
+	line-height: 1.6;
+	color: #334155;
+	margin-top: 10px;
+}
+
+.wcce-modal-status-bar {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding-top: 16px;
+	margin-top: 16px;
+	border-top: 1px solid #e2e8f0;
+}

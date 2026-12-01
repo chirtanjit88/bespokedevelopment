@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "bespoke/product-listing",
+  "title": "Product Listing Grid & Filters",
+  "description": "Complete product listing grid with filter sidebar, sorting options, live pagination and enquiry modal integration.",
+  "category": "bespoke-blocks",
+  "icon": "grid-view",
+  "keywords": ["product", "listing", "filters", "shop", "bespoke"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "supports": {
+    "align": ["full", "wide"],
+    "anchor": true,
+    "customClassName": true,
+    "jsx": true
+  }
+}

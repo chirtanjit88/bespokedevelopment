@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "bespoke/custom-solution-banner",
+  "title": "Custom Gift Solution Banner",
+  "description": "Wine & Gold custom gifting solution CTA banner with gift icon, headline, and enquire modal button.",
+  "category": "bespoke-blocks",
+  "icon": "megaphone",
+  "keywords": ["cta", "custom solution", "banner", "gift", "bespoke"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "supports": {
+    "align": ["full", "wide"],
+    "anchor": true,
+    "customClassName": true,
+    "jsx": true
+  }
+}

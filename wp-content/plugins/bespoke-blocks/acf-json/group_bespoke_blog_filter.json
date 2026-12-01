@@ -1,0 +1,241 @@
+{
+    "key": "group_bespoke_blog_filter",
+    "title": "Block: Blog Category Filter & Search Bar",
+    "fields": [
+        {
+            "key": "field_blog_filt_tab_cats",
+            "label": "Category Filtering",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_blog_filt_source",
+            "label": "Category Source Mode",
+            "name": "source_mode",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Automatically query all published blog categories or manually select specific ones to display.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "auto": "Auto (All Categories with Posts)",
+                "custom": "Select Specific Categories"
+            },
+            "default_value": "auto",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_blog_filt_cats",
+            "label": "Select Categories",
+            "name": "selected_categories",
+            "aria-label": "",
+            "type": "taxonomy",
+            "instructions": "Choose which categories to display as filter pills.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_blog_filt_source",
+                        "operator": "==",
+                        "value": "custom"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "taxonomy": "category",
+            "add_term": 0,
+            "save_terms": 0,
+            "load_terms": 0,
+            "return_format": "object",
+            "field_type": "multi_select",
+            "allow_null": 1,
+            "bidirectional": 0,
+            "multiple": 1,
+            "bidirectional_target": []
+        },
+        {
+            "key": "field_blog_filt_show_all",
+            "label": "Show 'All Articles' Pill",
+            "name": "show_all_pill",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Display the leading 'All Articles' button to reset active filters.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 1,
+            "ui": 1,
+            "ui_on_text": "Yes",
+            "ui_off_text": "No"
+        },
+        {
+            "key": "field_blog_filt_all_label",
+            "label": "'All Articles' Button Label",
+            "name": "all_label",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Text label for the reset button pill.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_blog_filt_show_all",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "All Articles",
+            "placeholder": "All Articles",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_blog_filt_tab_search",
+            "label": "Search & Behavior",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_blog_filt_enable_search",
+            "label": "Enable Live Search Box",
+            "name": "enable_search",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Display the quick search input on the right side of the filter bar.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 1,
+            "ui": 1,
+            "ui_on_text": "Enabled",
+            "ui_off_text": "Disabled"
+        },
+        {
+            "key": "field_blog_filt_search_placeholder",
+            "label": "Search Placeholder Text",
+            "name": "search_placeholder",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Placeholder text inside the search input box.",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_blog_filt_enable_search",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Search articles...",
+            "placeholder": "Search articles...",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_blog_filt_is_sticky",
+            "label": "Sticky Position On Scroll",
+            "name": "is_sticky",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Fix the filter bar to the top of the screen as the user scrolls down the page.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 1,
+            "ui": 1,
+            "ui_on_text": "Sticky",
+            "ui_off_text": "Static"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "bespoke\/blog-filter"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Fields for Blog Category Filter & Search Bar block (Reference: html\/blog.html lines 128-150).",
+    "show_in_rest": false,
+    "display_title": "",
+    "allow_ai_access": false,
+    "ai_description": "",
+    "modified": 1793094085
+}

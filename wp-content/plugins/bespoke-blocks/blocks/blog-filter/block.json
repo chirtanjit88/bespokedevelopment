@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "bespoke/blog-filter",
+  "title": "Blog Category Filter & Search",
+  "description": "Category filter pill buttons and live instant article search bar with smooth filtering integration.",
+  "category": "bespoke-blocks",
+  "icon": "filter",
+  "keywords": ["blog", "filter", "search", "category", "pills", "bespoke"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "supports": {
+    "align": ["full", "wide"],
+    "anchor": true,
+    "customClassName": true,
+    "jsx": true
+  }
+}

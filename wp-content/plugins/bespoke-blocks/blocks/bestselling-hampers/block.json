@@ -1,0 +1,19 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "bespoke/bestselling-hampers",
+  "title": "Bestselling Hampers Slider",
+  "description": "Carousel showcasing bestselling products automatically or via manual selection.",
+  "category": "bespoke-blocks",
+  "icon": "star-filled",
+  "keywords": ["bestselling", "hampers", "products", "slider", "carousel", "bespoke"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "supports": {
+    "align": ["full", "wide"],
+    "anchor": true,
+    "customClassName": true
+  }
+}

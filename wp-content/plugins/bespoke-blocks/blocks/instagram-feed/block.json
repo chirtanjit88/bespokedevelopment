@@ -1,0 +1,19 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "bespoke/instagram-feed",
+  "title": "Instagram Feed / Gallery",
+  "description": "Instagram feed gallery supporting live API fetch via Instagram Access Token or manual post curation.",
+  "category": "bespoke-blocks",
+  "icon": "instagram",
+  "keywords": ["instagram", "feed", "social", "gallery", "photos", "bespoke"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "supports": {
+    "align": ["full", "wide"],
+    "anchor": true,
+    "customClassName": true
+  }
+}

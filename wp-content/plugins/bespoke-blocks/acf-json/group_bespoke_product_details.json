@@ -1,0 +1,608 @@
+{
+    "key": "group_bespoke_product_details",
+    "title": "Product Details, Hamper Contents & Specifications",
+    "fields": [
+        {
+            "key": "field_prod_tab_overview",
+            "label": "Overview & Highlights",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_prod_overview_heading",
+            "label": "Overview Heading",
+            "name": "overview_heading",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Main headline for the overview section (e.g. A Thoughtful Gift For Valued Relationships).",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "A Thoughtful Gift For Valued Relationships",
+            "placeholder": "A Thoughtful Gift For Valued Relationships",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_prod_overview_desc",
+            "label": "Overview Description",
+            "name": "overview_description",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Leave blank to use the standard Product Description entered above.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "Enter custom overview description if different from main product description...",
+            "rows": 4,
+            "new_lines": "wpautop",
+            "maxlength": ""
+        },
+        {
+            "key": "field_prod_checklist",
+            "label": "Key Highlights \/ Feature Checklist",
+            "name": "overview_checklist",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "Add key selling points and features displayed with checkmarks. Leave empty to use standard curated defaults.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "table",
+            "pagination": 0,
+            "min": 0,
+            "max": 0,
+            "collapsed": "",
+            "button_label": "Add Feature Point",
+            "rows_per_page": 20,
+            "sub_fields": [
+                {
+                    "key": "field_prod_check_text",
+                    "label": "Feature Point",
+                    "name": "feature_text",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "placeholder": "e.g. Premium quality gourmet selection",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_prod_checklist"
+                }
+            ]
+        },
+        {
+            "key": "field_prod_tab_inside",
+            "label": "What's Inside (Hamper Items)",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_prod_inside_title",
+            "label": "Section Title",
+            "name": "whats_inside_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Heading displayed above items list (default: What's Inside).",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "What's Inside",
+            "placeholder": "What's Inside",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_prod_inside_items",
+            "label": "Hamper Items List",
+            "name": "whats_inside_items",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "Itemized breakdown of everything included in this hamper or gift set. Add, edit, reorder or delete items as needed.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "block",
+            "pagination": 0,
+            "min": 0,
+            "max": 0,
+            "collapsed": "field_prod_inside_name",
+            "button_label": "Add Hamper Item",
+            "rows_per_page": 20,
+            "sub_fields": [
+                {
+                    "key": "field_prod_inside_img",
+                    "label": "Item Thumbnail Image",
+                    "name": "item_image",
+                    "aria-label": "",
+                    "type": "image",
+                    "instructions": "Small thumbnail for this item (recommended ~100x100px).",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "return_format": "array",
+                    "library": "all",
+                    "preview_size": "thumbnail",
+                    "min_width": 0,
+                    "min_height": 0,
+                    "min_size": 0,
+                    "max_width": 0,
+                    "max_height": 0,
+                    "max_size": 0,
+                    "mime_types": "",
+                    "parent_repeater": "field_prod_inside_items"
+                },
+                {
+                    "key": "field_prod_inside_name",
+                    "label": "Item Name",
+                    "name": "item_title",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "e.g. Twinings English Breakfast Tea, Roasted Almonds, etc.",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "placeholder": "e.g. Twinings English Breakfast Tea",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_prod_inside_items"
+                },
+                {
+                    "key": "field_prod_inside_qty",
+                    "label": "Quantity \/ Weight Note",
+                    "name": "item_quantity",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "e.g. (100G), (150g), (1 pc)",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "placeholder": "(100G)",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_prod_inside_items"
+                }
+            ]
+        },
+        {
+            "key": "field_prod_tab_specs",
+            "label": "Product Specifications",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_prod_specs_title",
+            "label": "Specifications Card Title",
+            "name": "specs_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Heading for specifications card (default: Product Specifications).",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Product Specifications",
+            "placeholder": "Product Specifications",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_prod_spec_dims",
+            "label": "Box Dimensions",
+            "name": "spec_box_dimensions",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Leave blank to automatically use dimensions from WooCommerce Shipping settings.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "e.g. 32 cm (L) x 25 cm (W) x 8 cm (H)",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_prod_spec_wt",
+            "label": "Weight",
+            "name": "spec_weight",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Leave blank to automatically use weight from WooCommerce Shipping settings.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "e.g. Approx 1.2 kg",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_prod_spec_pack",
+            "label": "Packaging Type",
+            "name": "spec_packaging",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Description of outer packaging (e.g. Premium Gift Box, Handcrafted Wooden Crate).",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Premium Gift Box",
+            "placeholder": "Premium Gift Box",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_prod_spec_shelf",
+            "label": "Shelf Life",
+            "name": "spec_shelf_life",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Shelf life details (e.g. 6-12 months, varies by item).",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "6-12 months (varies by item)",
+            "placeholder": "6-12 months (varies by item)",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_prod_spec_moq",
+            "label": "Minimum Order Quantity (MOQ)",
+            "name": "spec_moq",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Minimum units per order (e.g. 10 units, 25 units).",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "10 units",
+            "placeholder": "10 units",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_prod_extra_specs",
+            "label": "Additional Specifications",
+            "name": "additional_specs",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "Optional custom rows (e.g. Material, Country of Origin, Custom Branding Type).",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "table",
+            "pagination": 0,
+            "min": 0,
+            "max": 0,
+            "collapsed": "",
+            "button_label": "Add Specification Row",
+            "rows_per_page": 20,
+            "sub_fields": [
+                {
+                    "key": "field_prod_extra_spec_lbl",
+                    "label": "Specification Label",
+                    "name": "label",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "e.g. Branding Technique",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_prod_extra_specs"
+                },
+                {
+                    "key": "field_prod_extra_spec_val",
+                    "label": "Specification Value",
+                    "name": "value",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "e.g. Gold Foil Debossing",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_prod_extra_specs"
+                }
+            ]
+        },
+        {
+            "key": "field_prod_tab_ship",
+            "label": "Shipping & Delivery",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_prod_ship_heading",
+            "label": "Shipping Heading",
+            "name": "shipping_heading",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Heading inside Shipping tab.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Pan-India Express Shipping & White-Glove Corporate Delivery",
+            "placeholder": "Pan-India Express Shipping & White-Glove Corporate Delivery",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_prod_ship_desc",
+            "label": "Shipping Content & Guidelines",
+            "name": "shipping_content",
+            "aria-label": "",
+            "type": "wysiwyg",
+            "instructions": "Leave blank to use default corporate delivery terms (Pan-India express logistics, multi-address dispatch, temperature sensitive packaging).",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_prod_tab_faq",
+            "label": "Visitor FAQs",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_prod_faqs",
+            "label": "Product-Specific FAQs",
+            "name": "product_faqs",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "Custom questions and answers for this product. If left empty, the site's default corporate gifting FAQs are displayed.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "row",
+            "pagination": 0,
+            "min": 0,
+            "max": 0,
+            "collapsed": "field_prod_faq_q",
+            "button_label": "Add FAQ Item",
+            "rows_per_page": 20,
+            "sub_fields": [
+                {
+                    "key": "field_prod_faq_q",
+                    "label": "Question",
+                    "name": "question",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "placeholder": "e.g. Can we customize the items inside this crate?",
+                    "default_value": "",
+                    "maxlength": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_prod_faqs"
+                },
+                {
+                    "key": "field_prod_faq_a",
+                    "label": "Answer",
+                    "name": "answer",
+                    "aria-label": "",
+                    "type": "wysiwyg",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "allow_in_bindings": 0,
+                    "tabs": "all",
+                    "toolbar": "full",
+                    "media_upload": 1,
+                    "delay": 0,
+                    "parent_repeater": "field_prod_faqs"
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "product"
+            }
+        ]
+    ],
+    "menu_order": 1,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Configure tabs, overview highlights, what's inside hamper contents, product specifications, shipping terms, and visitor FAQs for this product.",
+    "show_in_rest": 1,
+    "display_title": "",
+    "allow_ai_access": false,
+    "ai_description": "",
+    "modified": 1793185799
+}

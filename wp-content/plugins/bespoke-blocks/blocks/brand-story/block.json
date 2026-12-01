@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "bespoke/brand-story",
+  "title": "Brand Story / Philosophy",
+  "description": "Brand story and philosophy showcase with responsive image, floating highlight badge, narrative text, pullquote callout, and left/right image alignment.",
+  "category": "bespoke-blocks",
+  "icon": "book-alt",
+  "keywords": ["brand", "story", "philosophy", "about", "artisan", "bespoke"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "supports": {
+    "align": ["full", "wide"],
+    "anchor": true,
+    "customClassName": true,
+    "jsx": true
+  }
+}

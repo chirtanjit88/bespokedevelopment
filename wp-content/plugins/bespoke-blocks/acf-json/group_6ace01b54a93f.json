@@ -1,0 +1,266 @@
+{
+    "key": "group_6ace01b54a93f",
+    "title": "Block - Brand Story \/ Philosophy",
+    "fields": [
+        {
+            "key": "field_6ace01b5d1a01",
+            "label": "Image Position",
+            "name": "image_position",
+            "aria-label": "",
+            "type": "button_group",
+            "instructions": "Select whether the showcase image appears on the Left or Right.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "left": "Left (Default)",
+                "right": "Right"
+            },
+            "default_value": "left",
+            "return_format": "value",
+            "allow_null": 0,
+            "layout": "horizontal"
+        },
+        {
+            "key": "field_6ace01b5d1a02",
+            "label": "Showcase Image",
+            "name": "showcase_image",
+            "aria-label": "",
+            "type": "image",
+            "instructions": "Upload or select the story showcase presentation image.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "array",
+            "library": "all",
+            "min_width": "",
+            "min_height": "",
+            "min_size": "",
+            "max_width": "",
+            "max_height": "",
+            "max_size": "",
+            "mime_types": "",
+            "allow_in_bindings": 0,
+            "preview_size": "medium"
+        },
+        {
+            "key": "field_6ace01b5d1a03",
+            "label": "Custom Image Alt Text",
+            "name": "custom_image_alt",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Optional custom alt text. If left empty, image or title alt text will be used.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "100",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6ace01b5d1a04",
+            "label": "Badge Number \/ Metric",
+            "name": "badge_number",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Highlighted metric on the floating image badge (e.g. 12+). Leave empty to hide badge.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6ace01b5d1a05",
+            "label": "Badge Label",
+            "name": "badge_label",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Caption text under the badge metric (e.g. Years of Bespoke Curation).",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6ace01b5d1a06",
+            "label": "Section Pretitle",
+            "name": "section_pretitle",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Uppercase pretitle badge\/heading above the title (e.g. OUR PHILOSOPHY).",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6ace01b5d1a07",
+            "label": "Section Title",
+            "name": "section_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Main H2 section heading.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6ace01b5d1a08",
+            "label": "Story Content (Before Quote)",
+            "name": "story_paragraphs_before",
+            "aria-label": "",
+            "type": "wysiwyg",
+            "instructions": "Narrative paragraphs displayed before the pullquote callout.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "100",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "allow_in_bindings": 0,
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_6ace01b5d1a09",
+            "label": "Quote Text",
+            "name": "quote_text",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Pullquote callout text. Leave empty to hide quote box completely.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "100",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "rows": 3,
+            "placeholder": "",
+            "new_lines": "",
+            "allow_in_bindings": 0
+        },
+        {
+            "key": "field_6ace01b5d1a10",
+            "label": "Quote Author",
+            "name": "quote_author",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Author name or designation for the pullquote (e.g. — Arundhati Sen, Head of Bespoke Curation).",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "100",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6ace01b5d1a11",
+            "label": "Story Content (After Quote)",
+            "name": "story_paragraphs_after",
+            "aria-label": "",
+            "type": "wysiwyg",
+            "instructions": "Concluding narrative paragraphs displayed after the pullquote callout.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "100",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "allow_in_bindings": 0,
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "bespoke\/brand-story"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "display_title": "",
+    "allow_ai_access": false,
+    "ai_description": "",
+    "modified": 1791891147
+}

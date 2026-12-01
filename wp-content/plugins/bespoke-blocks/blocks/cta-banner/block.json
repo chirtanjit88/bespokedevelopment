@@ -1,0 +1,19 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "bespoke/cta-banner",
+  "title": "CTA Banner / Promo Banner",
+  "description": "Full-width Call to Action promo banner with custom background image, heading, copy, and button.",
+  "category": "bespoke-blocks",
+  "icon": "megaphone",
+  "keywords": ["cta", "banner", "promo", "custom gifting", "meaningful", "bespoke"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "supports": {
+    "align": ["full", "wide"],
+    "anchor": true,
+    "customClassName": true
+  }
+}

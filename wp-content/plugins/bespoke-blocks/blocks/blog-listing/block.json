@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "bespoke/blog-listing",
+  "title": "Blog Articles Grid & Sidebar",
+  "description": "2-Column blog article grid with live filtering, pagination, and editorial sidebar (Curator bio, Trending posts, Catalogue CTA, and Topics tag cloud).",
+  "category": "bespoke-blocks",
+  "icon": "grid-view",
+  "keywords": ["blog", "grid", "listing", "sidebar", "posts", "journal", "bespoke"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "supports": {
+    "align": ["full", "wide"],
+    "anchor": true,
+    "customClassName": true,
+    "jsx": true
+  }
+}

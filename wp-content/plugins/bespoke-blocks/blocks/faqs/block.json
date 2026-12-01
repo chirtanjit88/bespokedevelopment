@@ -1,0 +1,19 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "bespoke/faqs",
+  "title": "Visitor FAQs / Accordion",
+  "description": "Interactive FAQ accordion section with section headers and optional side showcase image.",
+  "category": "bespoke-blocks",
+  "icon": "editor-help",
+  "keywords": ["faq", "faqs", "accordion", "questions", "answers", "help", "bespoke"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "supports": {
+    "align": ["full", "wide"],
+    "anchor": true,
+    "customClassName": true
+  }
+}

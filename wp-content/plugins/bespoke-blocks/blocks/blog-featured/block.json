@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "bespoke/blog-featured",
+  "title": "Featured Blog Article",
+  "description": "Spotlight editorial featured blog post card with visual showcase, badges, reading metadata, excerpt, and link.",
+  "category": "bespoke-blocks",
+  "icon": "welcome-write-blog",
+  "keywords": ["blog", "featured", "article", "spotlight", "journal", "bespoke"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "supports": {
+    "align": ["full", "wide"],
+    "anchor": true,
+    "customClassName": true,
+    "jsx": true
+  }
+}

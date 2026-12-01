@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "bespoke/about-pillars",
+  "title": "About Pillars / What Guides Us",
+  "description": "Grid of core pillars featuring icon badges, titles, and descriptions inspired by about.html.",
+  "category": "bespoke-blocks",
+  "icon": "columns",
+  "keywords": ["pillars", "guides", "values", "about", "philosophy", "bespoke"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "supports": {
+    "align": ["full", "wide"],
+    "anchor": true,
+    "customClassName": true,
+    "jsx": true
+  }
+}

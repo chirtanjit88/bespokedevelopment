@@ -1,0 +1,19 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "bespoke/newsletter",
+  "title": "Newsletter Subscription",
+  "description": "Newsletter subscription bar with decorative gift line art, customizable headings, and subscribe form.",
+  "category": "bespoke-blocks",
+  "icon": "email",
+  "keywords": ["newsletter", "subscribe", "email", "form", "stay updated", "bespoke"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "supports": {
+    "align": ["full", "wide"],
+    "anchor": true,
+    "customClassName": true
+  }
+}

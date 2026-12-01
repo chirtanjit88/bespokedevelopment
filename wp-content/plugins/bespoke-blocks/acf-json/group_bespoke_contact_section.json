@@ -1,0 +1,270 @@
+{
+    "key": "group_bespoke_contact_section",
+    "title": "Block: Contact Details & Form",
+    "fields": [
+        {
+            "key": "field_contact_tab_details",
+            "label": "Contact Details",
+            "name": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_contact_details_pretitle",
+            "label": "Details Pretitle",
+            "name": "details_pretitle",
+            "type": "text",
+            "instructions": "Small gold pretitle on left column (e.g. OUR CONTACT DETAILS).",
+            "required": 0,
+            "conditional_logic": 0,
+            "default_value": "",
+            "placeholder": "OUR CONTACT DETAILS"
+        },
+        {
+            "key": "field_contact_details_title",
+            "label": "Details Title",
+            "name": "details_title",
+            "type": "text",
+            "instructions": "Main heading on left column (e.g. Let's Connect).",
+            "required": 0,
+            "conditional_logic": 0,
+            "default_value": "",
+            "placeholder": "Let's Connect"
+        },
+        {
+            "key": "field_contact_details_description",
+            "label": "Details Description",
+            "name": "details_description",
+            "type": "textarea",
+            "instructions": "Description paragraph below the title.",
+            "required": 0,
+            "conditional_logic": 0,
+            "default_value": "",
+            "placeholder": "Get in touch with us for enquiries...",
+            "rows": 3,
+            "new_lines": "br"
+        },
+        {
+            "key": "field_contact_phone_number",
+            "label": "Phone Number",
+            "name": "phone_number",
+            "type": "text",
+            "instructions": "Leave blank to inherit from Theme Options.",
+            "required": 0,
+            "conditional_logic": 0,
+            "default_value": "",
+            "placeholder": "+91 98765 43210"
+        },
+        {
+            "key": "field_contact_phone_hours",
+            "label": "Phone Hours / Subtitle",
+            "name": "phone_hours",
+            "type": "text",
+            "instructions": "Sub-label below phone number.",
+            "required": 0,
+            "conditional_logic": 0,
+            "default_value": "",
+            "placeholder": "(Mon - Sat, 9:00 AM - 6:00 PM)"
+        },
+        {
+            "key": "field_contact_phone_icon",
+            "label": "Phone Bootstrap Icon",
+            "name": "phone_icon",
+            "type": "text",
+            "instructions": "Bootstrap icon class (default: bi-telephone-fill).",
+            "required": 0,
+            "conditional_logic": 0,
+            "default_value": "",
+            "placeholder": "bi-telephone-fill"
+        },
+        {
+            "key": "field_contact_email_address",
+            "label": "Email Address",
+            "name": "email_address",
+            "type": "text",
+            "instructions": "Leave blank to inherit from Theme Options.",
+            "required": 0,
+            "conditional_logic": 0,
+            "default_value": "",
+            "placeholder": "demo.example@gmail.com"
+        },
+        {
+            "key": "field_contact_email_note",
+            "label": "Email Note / Subtitle",
+            "name": "email_note",
+            "type": "text",
+            "instructions": "Sub-label below email.",
+            "required": 0,
+            "conditional_logic": 0,
+            "default_value": "",
+            "placeholder": "(We reply within 24 hours)"
+        },
+        {
+            "key": "field_contact_email_icon",
+            "label": "Email Bootstrap Icon",
+            "name": "email_icon",
+            "type": "text",
+            "instructions": "Bootstrap icon class (default: bi-envelope-fill).",
+            "required": 0,
+            "conditional_logic": 0,
+            "default_value": "",
+            "placeholder": "bi-envelope-fill"
+        },
+        {
+            "key": "field_contact_office_address",
+            "label": "Office Address",
+            "name": "office_address",
+            "type": "textarea",
+            "instructions": "Leave blank to inherit from Theme Options.",
+            "required": 0,
+            "conditional_logic": 0,
+            "default_value": "",
+            "placeholder": "25A, Camac Street, Vardaan Market..."
+        },
+        {
+            "key": "field_contact_address_icon",
+            "label": "Address Bootstrap Icon",
+            "name": "address_icon",
+            "type": "text",
+            "instructions": "Bootstrap icon class (default: bi-geo-alt-fill).",
+            "required": 0,
+            "conditional_logic": 0,
+            "default_value": "",
+            "placeholder": "bi-geo-alt-fill"
+        },
+        {
+            "key": "field_contact_tab_social",
+            "label": "Social Channels",
+            "name": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_contact_social_heading",
+            "label": "Social Section Heading",
+            "name": "social_heading",
+            "type": "text",
+            "instructions": "Title above social icons.",
+            "required": 0,
+            "conditional_logic": 0,
+            "default_value": "",
+            "placeholder": "FOLLOW US ON"
+        },
+        {
+            "key": "field_contact_social_links",
+            "label": "Social Links",
+            "name": "social_links",
+            "type": "repeater",
+            "instructions": "Add social channels. If empty, falls back to Theme Options.",
+            "required": 0,
+            "conditional_logic": 0,
+            "layout": "table",
+            "button_label": "Add Social Channel",
+            "sub_fields": [
+                {
+                    "key": "field_contact_soc_label",
+                    "label": "Platform Label",
+                    "name": "label",
+                    "type": "text",
+                    "instructions": "Accessibility / title label (e.g. Instagram).",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "default_value": "",
+                    "placeholder": "Instagram"
+                },
+                {
+                    "key": "field_contact_soc_icon",
+                    "label": "Bootstrap Icon Class",
+                    "name": "icon",
+                    "type": "text",
+                    "instructions": "e.g. bi-instagram, bi-facebook, bi-youtube, bi-linkedin, bi-twitter-x, bi-whatsapp",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "default_value": "",
+                    "placeholder": "bi-instagram"
+                },
+                {
+                    "key": "field_contact_soc_url",
+                    "label": "Profile URL",
+                    "name": "url",
+                    "type": "url",
+                    "instructions": "Direct link to social profile.",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "default_value": "",
+                    "placeholder": "https://"
+                }
+            ]
+        },
+        {
+            "key": "field_contact_tab_form",
+            "label": "Message Form Card",
+            "name": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_contact_form_pretitle",
+            "label": "Form Pretitle",
+            "name": "form_pretitle",
+            "type": "text",
+            "instructions": "Small gold pretitle inside form card.",
+            "required": 0,
+            "conditional_logic": 0,
+            "default_value": "",
+            "placeholder": "SEND US A MESSAGE"
+        },
+        {
+            "key": "field_contact_form_title",
+            "label": "Form Title",
+            "name": "form_title",
+            "type": "text",
+            "instructions": "Main headline inside form card.",
+            "required": 0,
+            "conditional_logic": 0,
+            "default_value": "",
+            "placeholder": "We're Here To Help"
+        },
+        {
+            "key": "field_contact_form_shortcode",
+            "label": "Form Shortcode",
+            "name": "form_shortcode",
+            "type": "text",
+            "instructions": "Enter your contact form shortcode (e.g. [contact-form-7 id=\"...\"] or [wpforms id=\"...\"]). The form will render directly inside the card.",
+            "required": 0,
+            "conditional_logic": 0,
+            "default_value": "",
+            "placeholder": "[contact-form-7 id=\"...\"]"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "bespoke/contact-section"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "ACF Fields for Bespoke Contact Details & Form Block",
+    "show_in_rest": 1
+}

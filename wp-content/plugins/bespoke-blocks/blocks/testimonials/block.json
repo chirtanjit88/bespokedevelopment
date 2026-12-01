@@ -1,0 +1,19 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "bespoke/testimonials",
+  "title": "Testimonials Carousel",
+  "description": "Client testimonials carousel with star ratings, quotes, authors, and decorative botanical leaves.",
+  "category": "bespoke-blocks",
+  "icon": "format-quote",
+  "keywords": ["testimonial", "testimonials", "review", "reviews", "feedback", "clients", "bespoke"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "supports": {
+    "align": ["full", "wide"],
+    "anchor": true,
+    "customClassName": true
+  }
+}
