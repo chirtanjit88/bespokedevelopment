@@ -298,6 +298,43 @@ img {
   }
 }
 
+/* Mobile Offcanvas Navigation Drawer */
+@media (max-width: 991.98px) {
+  .bespoke-mobile-offcanvas {
+    max-width: 320px;
+    background-color: #FFFDF9;
+  }
+
+  .bespoke-mobile-offcanvas .navbar-nav {
+    gap: 0.25rem;
+  }
+
+  .bespoke-mobile-offcanvas .nav-link {
+    padding: 0.65rem 0;
+    font-size: 1rem;
+  }
+
+  .bespoke-mobile-offcanvas .nav-link.active::after,
+  .bespoke-mobile-offcanvas .nav-link.dropdown-toggle.active::after {
+    left: 0;
+    right: auto;
+    width: 32px !important;
+  }
+
+  .bespoke-mobile-offcanvas .dropdown-menu {
+    background-color: transparent;
+    padding-left: 1rem;
+    margin-top: 0;
+    box-shadow: none !important;
+  }
+
+  .bespoke-mobile-offcanvas .dropdown-item {
+    font-size: 0.92rem;
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
 .btn-enquire-arrow {
   display: inline-block;
   vertical-align: middle;

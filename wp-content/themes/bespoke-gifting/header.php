@@ -70,12 +70,19 @@ if ( is_array( $enquire_button_field ) && ! empty( $enquire_button_field['url'] 
             </a>
 
             <!-- Mobile Toggler -->
-            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#primaryNavbar" aria-controls="primaryNavbar" aria-expanded="false" aria-label="<?php esc_attr_e( 'Toggle navigation', 'bespoke-gifting' ); ?>">
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#primaryNavbar" aria-controls="primaryNavbar" aria-label="<?php esc_attr_e( 'Toggle navigation', 'bespoke-gifting' ); ?>">
                 <i class="bi bi-list fs-2 text-dark"></i>
             </button>
 
-            <!-- Navbar Links (100% Match html/product-details.html) -->
-            <div class="collapse navbar-collapse" id="primaryNavbar">
+            <!-- Offcanvas Mobile Menu / Desktop Navbar -->
+            <div class="offcanvas offcanvas-end offcanvas-lg bespoke-mobile-offcanvas flex-grow-1" tabindex="-1" id="primaryNavbar" aria-labelledby="primaryNavbarLabel">
+                <div class="offcanvas-header d-lg-none border-bottom px-4 py-3">
+                    <a class="navbar-brand py-0" href="<?php echo esc_url( home_url( '/' ) ); ?>" id="primaryNavbarLabel">
+                        <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/logo.png' ); ?>" alt="<?php echo esc_attr( $logo_alt ); ?>" class="navbar-brand-logo">
+                    </a>
+                    <button type="button" class="btn-close shadow-none" data-bs-dismiss="offcanvas" aria-label="<?php esc_attr_e( 'Close', 'bespoke-gifting' ); ?>"></button>
+                </div>
+                <div class="offcanvas-body d-lg-flex align-items-lg-center justify-content-lg-between px-4 px-lg-0 py-4 py-lg-0">
                 <?php
                 $is_home     = is_front_page() || is_home();
                 $is_products = is_singular( 'product' ) || is_post_type_archive( 'product' ) || is_page( 'products' ) || is_tax( 'product_cat' );
@@ -134,6 +141,7 @@ if ( is_array( $enquire_button_field ) && ! empty( $enquire_button_field['url'] 
                             <polyline points="9 1.5 14 6 9 10.5"></polyline>
                         </svg>
                     </a>
+                </div>
                 </div>
             </div>
         </div>
