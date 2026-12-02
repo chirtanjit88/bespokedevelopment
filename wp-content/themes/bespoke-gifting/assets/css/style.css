@@ -290,6 +290,14 @@ img {
   transform: rotate(180deg);
 }
 
+/* Show navbar dropdown submenu on hover on desktop */
+@media (min-width: 992px) {
+  .site-header .nav-item.dropdown:hover > .dropdown-menu {
+    display: block;
+    margin-top: 0;
+  }
+}
+
 .btn-enquire-arrow {
   display: inline-block;
   vertical-align: middle;

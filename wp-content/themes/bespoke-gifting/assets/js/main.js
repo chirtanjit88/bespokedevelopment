@@ -613,6 +613,16 @@
       AOS.refresh();
     });
   }
+
+  // 21. Allow clicking desktop dropdown parent link to navigate while hover opens submenu
+  $('.site-header .nav-item.dropdown > .dropdown-toggle').on('click', function (e) {
+    if (window.innerWidth >= 992) {
+      const href = $(this).attr('href');
+      if (href && href !== '#' && href.indexOf('#') !== 0) {
+        window.location.href = href;
+      }
+    }
+  });
   });
 })(jQuery);
 
