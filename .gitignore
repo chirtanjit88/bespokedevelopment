@@ -3,3 +3,6 @@
 
 # Ignore WordPress configuration file
 /wp-config.php
+
+# Ignore root .htaccess
+/.htaccess
