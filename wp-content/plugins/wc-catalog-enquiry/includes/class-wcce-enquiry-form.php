@@ -403,7 +403,7 @@ class WCCE_Enquiry_Form {
 			<!-- Customer Message -->
 			<div class="wcce-form-group">
 				<label for="<?php echo esc_attr( $context ); ?>-wcce-message" class="wcce-label">
-					<?php esc_html_e( 'Message / Enquiry Details', 'wc-catalog-enquiry' ); ?> <span class="wcce-required">*</span>
+					<?php esc_html_e( 'Enquiry Details', 'wc-catalog-enquiry' ); ?> <span class="wcce-required">*</span>
 				</label>
 				<textarea name="wcce_message" id="<?php echo esc_attr( $context ); ?>-wcce-message" class="wcce-textarea" rows="4" placeholder="<?php esc_attr_e( 'Provide quantity, requirements, timeline, or any questions...', 'wc-catalog-enquiry' ); ?>" required></textarea>
 			</div>
